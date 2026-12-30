@@ -115,3 +115,17 @@ button.link { background: none; border: 0; color: var(--accent); cursor: pointer
 .none { margin-top: 20px; }
 
 footer { margin-top: 40px; font-size: 0.85rem; border-top: 1px solid var(--line); padding-top: 12px; }
+
+#brand-more { margin: 14px 0 0; }
+details summary { cursor: pointer; color: var(--fg); }
+.key-row { display: flex; gap: 8px; }
+.key-row input {
+  flex: 1;
+  font: inherit;
+  padding: 6px 8px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--fg);
+}
+.key-row button { font: inherit; padding: 6px 12px; border-radius: 6px; border: 1px solid var(--line); background: var(--bg); color: var(--fg); cursor: pointer; }
