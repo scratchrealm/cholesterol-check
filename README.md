@@ -1,6 +1,6 @@
-# cholesterol-check
+# Heart-healthy food check
 
-A static web page that says whether a food or ingredient is worth limiting or avoiding when trying to lower LDL cholesterol. Live at https://scratchrealm.github.io/cholesterol-check/
+A static web page that says whether a food or ingredient is worth limiting or avoiding when trying to lower LDL cholesterol. Live at https://heart.magland.org/
 
 Nutrient data comes from [USDA FoodData Central](https://fdc.nal.usda.gov/) (SR Legacy, Foundation, and FNDDS survey foods; about 13,400 foods, public domain). Searches run in the browser, and past searches are kept in the browser's localStorage. There is no backend.
 
