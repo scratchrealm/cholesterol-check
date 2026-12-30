@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cholesterol food check</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Cholesterol food check</h1>
+    <p class="lede">Type a food or ingredient to see whether it is worth limiting or avoiding if you are trying to lower LDL cholesterol.</p>
+
+    <form id="form" autocomplete="off">
+      <input id="q" type="search" placeholder="e.g. butter, eggs, olive oil, cheese pizza" aria-label="Food or ingredient" autofocus>
+      <button type="submit">Check</button>
+    </form>
+    <p id="status" class="status">Loading food data…</p>
+
+    <section id="result" hidden></section>
+    <section id="matches" hidden>
+      <h2>Other matches</h2>
+      <ul id="match-list"></ul>
+    </section>
+
+    <section id="history-section" hidden>
+      <div class="history-head">
+        <h2>Past searches</h2>
+        <button id="clear-history" class="link">Clear</button>
+      </div>
+      <ul id="history"></ul>
+    </section>
+
+    <footer>
+      <p>Nutrient data: <a href="https://fdc.nal.usda.gov/">USDA FoodData Central</a> (SR Legacy, Foundation and FNDDS survey foods). Verdicts come from simple rules on saturated and trans fat, based on American Heart Association and US Dietary Guidelines advice; see <a href="https://github.com/scratchrealm/cholesterol-check/blob/main/site/rules.js">the rules</a>. Searches are saved only in this browser.</p>
+      <p>This is general dietary information, not medical advice. Talk to your doctor or a dietitian about your own diet.</p>
+    </footer>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
